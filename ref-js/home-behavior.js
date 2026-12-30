@@ -97,12 +97,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
 
-/* Preserve the approved daytime bottom CTA on legacy city templates too. */
-(function(){
- function init(){if(!/^\/(?:es\/)?locations\/[^/]+-hibachi-at-home\/?$/.test(location.pathname))return;document.querySelectorAll('.cta.cta-fire img.cta-bg').forEach(function(img){if(new URL(img.src,location.href).pathname.endsWith('/assets/occasions/chef-fire-show.webp'))img.src='/assets/heroes/hero-day-landscape.jpg';});}
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
-})();
-
 /* Approved queue navigation only; partner pages excluded. */
 (()=>{if(/^\/(?:kasu-resorts|fivestarvhr)(?:\/|$)/.test(location.pathname))return;if(document.documentElement.lang.toLowerCase().startsWith('es'))return;function add(){const make=(href,text)=>{const a=document.createElement('a');a.href=href;a.textContent=text;return a;};document.querySelectorAll('.navlinks,.mobile-menu>div').forEach(n=>{if(!n.querySelector('a[href="/blog/"]'))n.append(make('/blog/','Blog'));});document.querySelectorAll('footer').forEach(f=>{const privacy=f.querySelector('.privacy-link');if(privacy&&!privacy.querySelector('a[href="/booking-policy/"]'))privacy.prepend(make('/booking-policy/','Booking Policy'),document.createTextNode(' · '));if(f.querySelector('.queue-footer-links'))return;const n=document.createElement('nav');n.className='queue-footer-links';n.setAttribute('aria-label','Party ideas and blog');n.style.cssText='font-size:14px;line-height:2;padding:14px 0';[["/blog/outdoor-hibachi-holiday/","New Year's Eve Hibachi Party at Home"],["/blog/outdoor-hibachi-holiday/","Christmas Hibachi Party at Home"],["/blog/outdoor-hibachi-birthday/","Hibachi Birthday Party at Home"],["/blog/outdoor-hibachi-bachelorette/","Bachelorette Hibachi Party at Home"],["/blog/","Blog"]].forEach(([href,text],i)=>{if(i)n.append(document.createTextNode(' · '));n.append(make(href,text));});(privacy||f.querySelector('.copyright')||f).before(n);});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add,{once:true});else add();})();
 
