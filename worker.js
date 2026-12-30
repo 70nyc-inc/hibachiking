@@ -7,6 +7,11 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    if (url.pathname === "/gift-cards" || url.pathname === "/gift-cards/") {
+      url.pathname = "/contact/";
+      return Response.redirect(url.toString(), 301);
+    }
+
     const response = await env.ASSETS.fetch(request);
 
     if (url.hostname.endsWith(".workers.dev")) {
