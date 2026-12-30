@@ -1,0 +1,1 @@
+(()=>{const frames=[...document.querySelectorAll('.reel-viewport')];const fit=el=>{const f=el.querySelector('iframe');const ratio=el.clientWidth/326;f.style.transform=`scale(${ratio})`;el.style.height=`${600*ratio}px`;};frames.forEach(el=>{fit(el);new ResizeObserver(()=>fit(el)).observe(el);});})();

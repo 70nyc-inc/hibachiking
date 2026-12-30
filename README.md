@@ -2,13 +2,13 @@
 
 Static website for [hibachikingusa.com](https://www.hibachikingusa.com) — private hibachi catering at home.
 
-## Build
+This repository holds the current Hibachi King site: homepage, menu, gallery, city pages, and blog.
+
+## Preview
 
 ```bash
-node build.mjs
+python3 -m http.server 8795
 ```
-
-Page copy lives in `build.mjs`. Re-run the build after editing it. `style.css`, `script.js`, and `media/` are not generated.
 
 ## Deploy (Cloudflare)
 
@@ -16,8 +16,4 @@ Page copy lives in `build.mjs`. Re-run the build after editing it. `style.css`, 
 npx wrangler deploy
 ```
 
-Attach the custom domain `www.hibachikingusa.com` in the Cloudflare dashboard after the first deploy.
-
-## Contents
-
-Pre-built HTML, CSS, JS, `_redirects`, `sitemap.xml`, and `llms.txt`.
+The live domain is currently offline until a production deploy is requested.

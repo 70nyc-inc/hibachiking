@@ -1,9 +1,0 @@
-{
-  "name": "hibachikingusa",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "build": "node build.mjs",
-    "preview": "python3 -m http.server 8787"
-  }
-}

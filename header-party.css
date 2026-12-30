@@ -1,0 +1,409 @@
+/* Shared Hibachi King header. */
+html body nav.nav,
+html body.home nav.nav,
+html body.inner-page nav.nav,
+html body.menu-page nav.nav,
+html body.dallas-page nav.nav,
+html body.site-city-design nav.nav{
+  position:fixed!important;
+  top:0;left:0;right:0;
+  z-index:1000!important;
+  background:rgba(255,255,255,.97)!important;
+  color:#1A1A1A!important;
+  border-bottom:1px solid #E5E7EB!important;
+  box-shadow:0 2px 16px rgba(0,0,0,.04)!important;
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+}
+html body nav.nav > .navrow,
+html body.home nav.nav > .navrow,
+html body.inner-page nav.nav > .navrow,
+html body.menu-page nav.nav > .navrow{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  flex-wrap:nowrap!important;
+  gap:12px!important;
+  width:min(1200px,calc(100% - 32px))!important;
+  min-height:84px!important;
+  height:auto!important;
+  padding:10px 0!important;
+}
+html body nav.nav > .navrow > .logo,
+html body nav.nav > .navrow > .logo.hibachiking-badge-logo,
+html body.home nav.nav > .navrow > .logo,
+html body.inner-page nav.nav > .navrow > .logo,
+html body.menu-page nav.nav > .navrow > .logo{
+  display:flex!important;
+  align-items:center!important;
+  gap:10px!important;
+  flex:0 0 auto!important;
+  width:auto!important;
+  height:auto!important;
+  margin:0 auto 0 0!important;
+  padding:6px 12px 6px 6px!important;
+  background:linear-gradient(135deg,#18181b 0%,#27272a 100%)!important;
+  border-radius:12px!important;
+  box-shadow:0 2px 12px rgba(0,0,0,.08)!important;
+  text-decoration:none!important;
+}
+html body nav.nav .hibachiking-badge-image{
+  width:44px!important;
+  height:44px!important;
+  border-radius:50%!important;
+  object-fit:cover!important;
+}
+html body nav.nav .header-company-wordmark,
+html body nav.nav .navrow > .logo .header-company-wordmark,
+html body.home nav.nav .header-company-wordmark,
+html body.inner-page nav.nav .header-company-wordmark,
+html body.menu-page nav.nav .header-company-wordmark{
+  display:inline!important;
+  color:#F6F0E6!important;
+  font-family:"Barlow Condensed","Arial Narrow",sans-serif!important;
+  font-size:18px!important;
+  font-weight:700!important;
+  letter-spacing:.04em!important;
+  line-height:1!important;
+}
+html body nav.nav > .navrow > .navlinks,
+html body.home nav.nav > .navrow > .navlinks,
+html body.inner-page nav.nav > .navrow > .navlinks,
+html body.menu-page nav.nav > .navrow > .navlinks{
+  display:contents!important;
+}
+html body nav.nav > .navrow > .navlinks > a:not(.btn),
+html body.home nav.nav > .navrow > .navlinks > a:not(.btn),
+html body.inner-page nav.nav > .navrow > .navlinks > a:not(.btn),
+html body.menu-page nav.nav > .navrow > .navlinks > a:not(.btn){
+  display:inline-flex!important;
+  align-items:center!important;
+  padding:7px 10px!important;
+  border:0!important;
+  border-radius:8px!important;
+  background:transparent!important;
+  color:#1A1A1A!important;
+  font-family:Inter,"DM Sans",Arial,sans-serif!important;
+  font-size:13.5px!important;
+  font-weight:500!important;
+  letter-spacing:0!important;
+  text-decoration:none!important;
+  white-space:nowrap!important;
+}
+html body nav.nav > .navrow > .navlinks > a:not(.btn):hover,
+html body.inner-page nav.nav > .navrow > .navlinks > a:not(.btn):hover,
+html body.menu-page nav.nav > .navrow > .navlinks > a:not(.btn):hover,
+html body nav.nav > .navrow > .navlinks > a[aria-current="page"],
+html body.inner-page nav.nav > .navrow > .navlinks > a[aria-current="page"],
+html body.menu-page nav.nav > .navrow > .navlinks > a[aria-current="page"]{
+  color:#C8102E!important;
+  background:#F3F4F6!important;
+}
+html body nav.nav > .navrow > .navlinks .nav-city-desktop{display:inline!important}
+html body nav.nav > .navrow > .navlinks .nav-city-mobile{display:none!important}
+html body nav.nav > .navrow > .nav-socials,
+html body.home nav.nav > .navrow > .nav-socials,
+html body.inner-page nav.nav > .navrow > .nav-socials,
+html body.menu-page nav.nav > .navrow > .nav-socials{
+  display:flex!important;
+  align-items:center!important;
+  gap:6px!important;
+  order:2!important;
+  margin:0!important;
+}
+html body nav.nav > .navrow > .nav-socials > a{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:34px!important;
+  height:34px!important;
+  border-radius:50%!important;
+  background:#F3F4F6!important;
+  border:1px solid #E5E7EB!important;
+  color:#1A1A1A!important;
+  font-size:0!important;
+  text-decoration:none!important;
+}
+html body nav.nav > .navrow > .nav-socials > a svg{
+  width:16px;height:16px;display:block;fill:currentColor;
+}
+html body nav.nav > .navrow > .nav-socials > a:hover{
+  background:#C8102E!important;
+  border-color:#C8102E!important;
+  color:#fff!important;
+}
+html body nav.nav > .navrow > .estimate-nav-phone,
+html body nav.nav > .navrow > a.estimate-nav-phone,
+html body.home nav.nav > .navrow > .estimate-nav-phone,
+html body.inner-page nav.nav > .navrow > .estimate-nav-phone,
+html body.menu-page nav.nav > .navrow > .estimate-nav-phone{
+  display:none!important;
+}
+html body nav.nav > .navrow > .navlinks > a.btn,
+html body nav.nav > .navrow > .navlinks > a.btn.red,
+html body.home nav.nav > .navrow > .navlinks > a.btn,
+html body.inner-page nav.nav > .navrow > .navlinks > a.btn,
+html body.menu-page nav.nav > .navrow > .navlinks > a.btn{
+  order:3!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:36px!important;
+  padding:8px 14px!important;
+  border:0!important;
+  border-radius:50px!important;
+  background:linear-gradient(135deg,#C8102E,#9B1024)!important;
+  color:#fff!important;
+  font-family:Inter,"DM Sans",Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:600!important;
+  letter-spacing:.02em!important;
+  box-shadow:0 8px 32px rgba(200,16,46,.18)!important;
+  text-decoration:none!important;
+}
+html body nav.nav > .navrow > .navlinks > a.btn:hover{
+  transform:translateY(-1px);
+  box-shadow:0 12px 36px rgba(200,16,46,.32)!important;
+}
+html body nav.nav > .navrow > .mobile-menu,
+html body.home nav.nav > .navrow > .mobile-menu,
+html body.inner-page nav.nav > .navrow > .mobile-menu,
+html body.menu-page nav.nav > .navrow > .mobile-menu{display:none!important}
+html body nav.nav .mobile-menu > summary{
+  display:grid!important;
+  place-items:center!important;
+  width:44px!important;
+  height:44px!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  list-style:none!important;
+}
+html body nav.nav .mobile-menu > summary::-webkit-details-marker{display:none}
+html body nav.nav .header-hamburger{display:grid;width:22px;gap:5px}
+html body nav.nav .header-hamburger i,
+html body.home nav.nav .header-hamburger i,
+html body.inner-page nav.nav .header-hamburger i,
+html body.menu-page nav.nav .header-hamburger i,
+html body.dallas-page nav.nav .header-hamburger i,
+html body.site-city-design nav.nav .header-hamburger i,
+html body nav.nav.is-scrolled .header-hamburger i,
+html body.home nav.nav.is-scrolled .header-hamburger i,
+html body.dallas-page nav.nav.is-scrolled .header-hamburger i,
+html body.site-city-design nav.nav.is-scrolled .header-hamburger i{
+  display:block;height:2px;border-radius:2px;background:#1A1A1A!important;
+}
+html body nav.nav .mobile-menu > div{
+  position:absolute;right:0;top:calc(100% + 8px);
+  min-width:220px;padding:12px;
+  background:#fff!important;
+  border:1px solid #E5E7EB;
+  border-radius:12px;
+  box-shadow:0 12px 32px rgba(0,0,0,.12);
+}
+html body nav.nav .mobile-menu > div > a,
+html body nav.nav .menu-social-links a{
+  display:block;padding:10px 8px;color:#1A1A1A!important;text-decoration:none;font-weight:600;
+}
+
+/* Homepage and city pages: transparent overlay until scroll */
+html body.home nav.nav:not(.is-scrolled),
+html body.dallas-page nav.nav:not(.is-scrolled),
+html body.site-city-design nav.nav:not(.is-scrolled){
+  background:transparent!important;
+  border-bottom:0!important;
+  box-shadow:none!important;
+}
+html body.home nav.nav:not(.is-scrolled) > .navrow > .logo,
+html body.dallas-page nav.nav:not(.is-scrolled) > .navrow > .logo,
+html body.site-city-design nav.nav:not(.is-scrolled) > .navrow > .logo{
+  background:transparent!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+html body.home nav.nav:not(.is-scrolled) .header-company-wordmark,
+html body.dallas-page nav.nav:not(.is-scrolled) .header-company-wordmark,
+html body.site-city-design nav.nav:not(.is-scrolled) .header-company-wordmark{
+  color:#fff!important;
+}
+html body.home nav.nav:not(.is-scrolled) > .navrow > .navlinks > a:not(.btn),
+html body.dallas-page nav.nav:not(.is-scrolled) > .navrow > .navlinks > a:not(.btn),
+html body.site-city-design nav.nav:not(.is-scrolled) > .navrow > .navlinks > a:not(.btn){
+  color:rgba(255,255,255,.78)!important;
+}
+html body.home nav.nav:not(.is-scrolled) > .navrow > .navlinks > a:not(.btn):hover,
+html body.dallas-page nav.nav:not(.is-scrolled) > .navrow > .navlinks > a:not(.btn):hover,
+html body.site-city-design nav.nav:not(.is-scrolled) > .navrow > .navlinks > a:not(.btn):hover{
+  color:#fff!important;
+  background:rgba(255,255,255,.1)!important;
+}
+html body.home nav.nav:not(.is-scrolled) > .navrow > .nav-socials > a,
+html body.dallas-page nav.nav:not(.is-scrolled) > .navrow > .nav-socials > a,
+html body.site-city-design nav.nav:not(.is-scrolled) > .navrow > .nav-socials > a{
+  background:rgba(255,255,255,.12)!important;
+  border-color:rgba(255,255,255,.28)!important;
+  color:#fff!important;
+}
+html body.home nav.nav:not(.is-scrolled) .header-hamburger i,
+html body.dallas-page nav.nav:not(.is-scrolled) .header-hamburger i,
+html body.site-city-design nav.nav:not(.is-scrolled) .header-hamburger i{
+  background:#fff!important;
+}
+
+/* White header: dark text and icons */
+html body nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn),
+html body.home nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn),
+html body.dallas-page nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn),
+html body.site-city-design nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn),
+html body.inner-page nav.nav > .navrow > .navlinks > a:not(.btn),
+html body.menu-page nav.nav > .navrow > .navlinks > a:not(.btn){
+  color:#1A1A1A!important;
+}
+html body nav.nav.is-scrolled > .navrow > .nav-socials > a,
+html body.home nav.nav.is-scrolled > .navrow > .nav-socials > a,
+html body.dallas-page nav.nav.is-scrolled > .navrow > .nav-socials > a,
+html body.site-city-design nav.nav.is-scrolled > .navrow > .nav-socials > a,
+html body.inner-page nav.nav > .navrow > .nav-socials > a,
+html body.menu-page nav.nav > .navrow > .nav-socials > a{
+  color:#1A1A1A!important;
+  border-color:#D1D5DB!important;
+}
+html body nav.nav.is-scrolled .header-company-wordmark,
+html body.home nav.nav.is-scrolled .header-company-wordmark,
+html body.home nav.nav.is-scrolled .navrow > .logo .header-company-wordmark,
+html body.dallas-page nav.nav.is-scrolled .header-company-wordmark,
+html body.site-city-design nav.nav.is-scrolled .header-company-wordmark,
+html body.dallas-page nav.nav.is-scrolled > .navrow > .logo .header-company-wordmark,
+html body.site-city-design nav.nav.is-scrolled > .navrow > .logo .header-company-wordmark,
+html body.dallas-page nav.nav.is-scrolled > .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.site-city-design nav.nav.is-scrolled > .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.inner-page nav.nav .header-company-wordmark,
+html body.menu-page nav.nav .header-company-wordmark,
+html body.inner-page nav.nav .navrow > .logo .header-company-wordmark,
+html body.menu-page nav.nav .navrow > .logo .header-company-wordmark{
+  color:#F6F0E6!important;
+}
+html body nav.nav.is-scrolled > .navrow > .logo,
+html body.home nav.nav.is-scrolled > .navrow > .logo,
+html body.dallas-page nav.nav.is-scrolled > .navrow > .logo,
+html body.site-city-design nav.nav.is-scrolled > .navrow > .logo,
+html body.inner-page nav.nav > .navrow > .logo,
+html body.menu-page nav.nav > .navrow > .logo{
+  background:linear-gradient(135deg,#18181b 0%,#27272a 100%)!important;
+  border-radius:12px!important;
+  box-shadow:0 2px 12px rgba(0,0,0,.08)!important;
+  padding:6px 12px 6px 6px!important;
+}
+html body nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn):hover,
+html body.home nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn):hover,
+html body.dallas-page nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn):hover,
+html body.site-city-design nav.nav.is-scrolled > .navrow > .navlinks > a:not(.btn):hover,
+html body.inner-page nav.nav > .navrow > .navlinks > a[aria-current="page"],
+html body.menu-page nav.nav > .navrow > .navlinks > a[aria-current="page"]{
+  color:#C8102E!important;
+}
+
+html body.inner-page,
+html body.menu-page{padding-top:96px}
+html body.home > .priority-markets{display:none!important}
+html body.home section.hero.mix-hero,
+html body.home section.hero.home-hero{padding-top:108px!important}
+html body.dallas-page section.hero.fire-hero.mix-hero,
+html body.site-city-design section.hero.fire-hero.mix-hero{padding-top:128px!important}
+
+html body .city-crumb{
+  position:absolute;
+  top:92px;
+  left:0;right:0;
+  z-index:20;
+  background:transparent!important;
+  color:rgba(255,255,255,.78)!important;
+  padding:8px 20px!important;
+}
+html body .city-crumb a{color:#fff!important}
+html body.dallas-page,
+html body.site-city-design{position:relative}
+
+@media (max-width:999px){
+  html body nav.nav > .navrow,
+  html body.home nav.nav > .navrow,
+  html body.inner-page nav.nav > .navrow,
+  html body.menu-page nav.nav > .navrow{
+    min-height:72px!important;
+    width:calc(100% - 24px)!important;
+  }
+  html body nav.nav > .navrow > .navlinks,
+  html body.home nav.nav > .navrow > .navlinks,
+  html body.inner-page nav.nav > .navrow > .navlinks,
+  html body.menu-page nav.nav > .navrow > .navlinks{
+    display:flex!important;
+    flex:0 0 auto!important;
+    margin-left:auto!important;
+  }
+  html body nav.nav > .navrow > .navlinks > a:not(.btn),
+  html body.home nav.nav > .navrow > .navlinks > a:not(.btn),
+  html body.inner-page nav.nav > .navrow > .navlinks > a:not(.btn),
+  html body.menu-page nav.nav > .navrow > .navlinks > a:not(.btn),
+  html body nav.nav > .navrow > .nav-socials,
+  html body.home nav.nav > .navrow > .nav-socials,
+  html body.inner-page nav.nav > .navrow > .nav-socials,
+  html body.menu-page nav.nav > .navrow > .nav-socials{display:none!important}
+  html body nav.nav > .navrow > .navlinks > a.btn,
+  html body.home nav.nav > .navrow > .navlinks > a.btn,
+  html body.inner-page nav.nav > .navrow > .navlinks > a.btn,
+  html body.menu-page nav.nav > .navrow > .navlinks > a.btn{display:inline-flex!important}
+  html body nav.nav > .navrow > .mobile-menu,
+  html body.home nav.nav > .navrow > .mobile-menu,
+  html body.inner-page nav.nav > .navrow > .mobile-menu,
+  html body.menu-page nav.nav > .navrow > .mobile-menu{
+    display:block!important;
+    position:relative!important;
+    order:4!important;
+  }
+  html body nav.nav .header-company-wordmark,
+  html body.home nav.nav .header-company-wordmark,
+  html body.inner-page nav.nav .header-company-wordmark,
+  html body.menu-page nav.nav .header-company-wordmark{
+    display:inline!important;
+    font-family:"Barlow Condensed","Arial Narrow",sans-serif!important;
+    font-size:15px!important;
+    font-weight:700!important;
+    letter-spacing:.04em!important;
+  }
+  html body.inner-page,
+  html body.menu-page{padding-top:80px}
+  html body .city-crumb{top:76px}
+  html body.home section.hero.mix-hero,
+  html body.home section.hero.home-hero{padding-top:96px!important}
+  html body.dallas-page section.hero.fire-hero.mix-hero,
+  html body.site-city-design section.hero.fire-hero.mix-hero{padding-top:120px!important}
+}
+
+/* Logo wordmark uses the site display face, overriding older DM Sans header rules. */
+html body nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.home nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.inner-page nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.menu-page nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.dallas-page nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.site-city-design nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+html body.home nav.nav .navrow>.logo.hibachiking-badge-logo .header-company-wordmark,
+html body.inner-page nav.nav .navrow>.logo.hibachiking-badge-logo .header-company-wordmark,
+html body.menu-page nav.nav .navrow>.logo.hibachiking-badge-logo .header-company-wordmark{
+  font-family:"Barlow Condensed","Arial Narrow",sans-serif!important;
+  font-size:18px!important;
+  font-weight:700!important;
+  letter-spacing:.04em!important;
+}
+@media (max-width:999px){
+  html body nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.home nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.inner-page nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.menu-page nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.dallas-page nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.site-city-design nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.home nav.nav .navrow>.logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.inner-page nav.nav .navrow>.logo.hibachiking-badge-logo .header-company-wordmark,
+  html body.menu-page nav.nav .navrow>.logo.hibachiking-badge-logo .header-company-wordmark{
+    font-size:15px!important;
+  }
+}

@@ -1,0 +1,55 @@
+/* City landing pages keep the reference layout. Color comes from the Hibachi King homepage. */
+:root{--red:#C8102E}
+html body nav.nav{background:#14110F!important;color:#F6F0E6!important;border-bottom:0!important}
+html body nav.nav .header-company-wordmark,
+html body nav.nav .navlinks a,
+html body nav.nav .estimate-nav-phone,
+html body nav.nav .location-link,
+html body nav.nav .nav-socials a,
+html body nav.nav > .navrow > .logo,
+html body nav.nav > .navrow > .logo em,
+html body nav.nav > .navrow > .logo .desktop-wordmark,
+html body nav.nav > .navrow > .navlinks > a:not(.btn),
+html body nav.nav > .navrow > a.estimate-nav-phone,
+html body nav.nav > .navrow > a.estimate-nav-phone:visited,
+html body nav.nav > .navrow > a.estimate-nav-phone > span,
+html body nav.nav > .navrow > .nav-socials a,
+html body nav.nav > .navrow > .nav-socials > a,
+html body nav.nav .mobile-menu > summary,
+html body nav.nav .header-hamburger{color:#F6F0E6!important}
+html body nav.nav .navrow > .logo .header-company-wordmark,
+html body nav.nav .navrow > .logo.hibachiking-badge-logo .header-company-wordmark{color:#F6F0E6!important}
+html body nav.nav > .navrow > a.estimate-nav-phone > span[aria-hidden="true"]{filter:none!important}
+html body nav.nav > .navrow > .nav-socials > a{border-color:#F6F0E6!important}
+html body nav.nav .header-company-wordmark{font-family:"DM Sans",Inter,Arial,sans-serif!important;font-weight:500!important;font-size:15px!important;letter-spacing:.12em!important}
+html body nav.nav .navlinks a.btn,
+html body nav.nav .navlinks a.btn.red,
+html body .btn.red,
+html body a.btn.red,
+html body .mobilebar a:last-child,
+html body .header-language a[aria-current="page"],
+html body .header-v119-languages a[aria-current="page"],
+html body [class*="-book"],
+html body .booking-region-options button[aria-pressed="true"]{background:#C8102E!important;border-color:#C8102E!important;color:#fff!important}
+html body .fw-local span{background:transparent!important;color:#C8102E!important}
+html body .hot,
+html body .fw-script,
+html body .ranking-eyebrow,
+html body .fw-flame,
+html body .hero-v116 h1 span,
+html body .local-heading .hot{color:#C8102E!important}
+html body .fw-local{color:#F6F0E6}
+html body .announce{display:none!important}
+
+img.hero-fire-video,img.motion-reel-video,img.social-cover{object-fit:cover;display:block}
+.fw-map img,.cta-bg{object-fit:cover}
+
+video.hero-fire-video{object-fit:cover;display:block}
+
+.city-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 20px;background:#14110F;color:rgba(246,240,230,.78);font-size:13px}
+.city-crumb a{color:#F6F0E6;text-decoration:underline;text-underline-offset:3px}
+.city-local-note{padding:36px 0;background:#F6F0E6;color:#1C1210}
+.city-local-note .wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.city-local-note h2{margin:0 0 12px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:36px;line-height:1;font-weight:800}
+.city-local-note p{margin:0 0 12px;max-width:46em;font-size:17px;line-height:1.7;color:#3f3934}
+.city-local-note a{color:#C8102E;font-weight:700}

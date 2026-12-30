@@ -1,0 +1,9 @@
+.king-finder{margin-top:1.6rem;padding:1.2rem;border:1px solid var(--line);background:var(--paper)}
+.king-finder h2{margin:0 0 .4rem;font-size:clamp(1.6rem,3vw,2.2rem)}
+.king-finder p{margin:0 0 1rem;color:var(--muted)}
+.king-finder form{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) auto;gap:.7rem;align-items:end}
+.king-finder label{display:grid;gap:.35rem;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.king-finder input,.king-finder select,.king-finder button{min-height:48px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;padding:.7rem .8rem}
+.king-finder button{background:var(--night);color:#fff;border-color:var(--night);cursor:pointer}
+.king-finder .finder-results,.king-finder .finder-status,.king-finder .finder-more,.king-finder .finder-empty{display:none}
+@media(max-width:760px){.king-finder form{grid-template-columns:1fr}}

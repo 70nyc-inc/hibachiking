@@ -1,0 +1,103 @@
+/* Shared homepage header and footer for inner pages. */
+html body.inner-page,
+html body.menu-page{margin:0;background:#F6F0E6!important;color:#1C1210!important;font-family:"DM Sans",Arial,sans-serif}
+body.inner-page .wrap,
+body.menu-page .wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+
+html body.inner-page nav.nav,
+html body.menu-page nav.nav{background:#14110F!important;color:#F6F0E6!important;border-bottom:0!important;position:sticky;top:0;z-index:50}
+html body.inner-page nav.nav > .navrow > .logo,
+html body.menu-page nav.nav > .navrow > .logo,
+html body.inner-page nav.nav .navrow>.logo .header-company-wordmark,
+html body.menu-page nav.nav .navrow>.logo .header-company-wordmark{color:#F6F0E6!important;font-family:"DM Sans",Arial,sans-serif!important;font-size:15px!important;font-weight:500!important;letter-spacing:0!important;line-height:1!important}
+html body.inner-page nav.nav > .navrow > .navlinks > a:not(.btn),
+html body.menu-page nav.nav > .navrow > .navlinks > a:not(.btn),
+html body.inner-page nav.nav > .navrow > .estimate-nav-phone,
+html body.menu-page nav.nav > .navrow > .estimate-nav-phone,
+html body.inner-page nav.nav > .navrow > a.estimate-nav-phone,
+html body.menu-page nav.nav > .navrow > a.estimate-nav-phone,
+html body.inner-page nav.nav > .navrow > a.estimate-nav-phone:visited,
+html body.menu-page nav.nav > .navrow > a.estimate-nav-phone:visited{color:#F6F0E6!important}
+html body.inner-page nav.nav > .navrow > .estimate-nav-phone span,
+html body.menu-page nav.nav > .navrow > .estimate-nav-phone span,
+html body.inner-page nav.nav > .navrow > a.estimate-nav-phone > span,
+html body.menu-page nav.nav > .navrow > a.estimate-nav-phone > span{display:none!important}
+html body.inner-page nav.nav > .navrow > .navlinks > a.btn,
+html body.menu-page nav.nav > .navrow > .navlinks > a.btn{background:transparent!important;color:#F6F0E6!important;border:1.5px solid #F6F0E6!important;border-radius:0!important}
+html body.inner-page nav.nav > .navrow > .navlinks > a.btn:hover,
+html body.menu-page nav.nav > .navrow > .navlinks > a.btn:hover{background:#C8102E!important;border-color:#C8102E!important;color:#fff!important}
+html body.inner-page nav.nav > .navrow > .nav-socials,
+html body.menu-page nav.nav > .navrow > .nav-socials{display:none!important}
+html body.inner-page nav.nav > .navrow > .mobile-menu > summary,
+html body.menu-page nav.nav > .navrow > .mobile-menu > summary{background:transparent!important;color:#F6F0E6!important;border-color:rgba(246,240,230,.35)!important}
+html body.inner-page nav.nav .header-hamburger i,
+html body.menu-page nav.nav .header-hamburger i{background:#F6F0E6!important}
+html body.inner-page nav.nav .mobile-menu>div,
+html body.menu-page nav.nav .mobile-menu>div{background:#F6F0E6!important}
+html body.inner-page nav.nav .mobile-menu>div>a,
+html body.menu-page nav.nav .mobile-menu>div>a,
+html body.inner-page nav.nav .menu-social-links a,
+html body.menu-page nav.nav .menu-social-links a{color:#1C1210!important}
+html body.inner-page .mobilebar,
+html body.menu-page .mobilebar{background:#14110F!important;border-top:0!important;color:#F6F0E6!important}
+html body.inner-page .mobilebar a,
+html body.menu-page .mobilebar a,
+html body.inner-page .mobilebar a:visited,
+html body.menu-page .mobilebar a:visited{background:transparent!important;color:#F6F0E6!important}
+html body.inner-page .mobilebar a:nth-child(3),
+html body.menu-page .mobilebar a:nth-child(3),
+html body.inner-page .mobilebar a:nth-child(3):visited,
+html body.menu-page .mobilebar a:nth-child(3):visited{background:#C8102E!important;color:#fff!important}
+
+@media (min-width:1000px){
+  html body.inner-page nav.nav > .navrow,
+  html body.menu-page nav.nav > .navrow{display:flex!important;flex-wrap:nowrap;align-items:center;gap:clamp(11px,1.15vw,19px);width:min(1280px,calc(100% - 40px));min-height:72px!important;height:auto!important;padding:10px 0!important}
+  html body.inner-page nav.nav > .navrow > .logo,
+  html body.menu-page nav.nav > .navrow > .logo{display:flex!important;align-items:center;gap:10px;margin:0 auto 0 0}
+  html body.inner-page nav.nav > .navrow > .navlinks,
+  html body.menu-page nav.nav > .navrow > .navlinks{display:contents!important}
+  html body.inner-page nav.nav > .navrow > .navlinks > a:not(.btn),
+  html body.menu-page nav.nav > .navrow > .navlinks > a:not(.btn),
+  html body.inner-page nav.nav > .navrow > .estimate-nav-phone,
+  html body.menu-page nav.nav > .navrow > .estimate-nav-phone{display:inline-flex!important;align-items:center;font-size:clamp(12px,1.05vw,15px);font-weight:700;white-space:nowrap;padding:6px 0;border:0}
+  html body.inner-page nav.nav > .navrow > .navlinks .nav-city-desktop,
+  html body.menu-page nav.nav > .navrow > .navlinks .nav-city-desktop{display:inline!important}
+  html body.inner-page nav.nav > .navrow > .navlinks .nav-city-mobile,
+  html body.menu-page nav.nav > .navrow > .navlinks .nav-city-mobile{display:none!important}
+  html body.inner-page nav.nav > .navrow > .navlinks > a.btn,
+  html body.menu-page nav.nav > .navrow > .navlinks > a.btn{order:3;display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;padding:10px 16px}
+  html body.inner-page nav.nav > .navrow > .estimate-nav-phone,
+  html body.menu-page nav.nav > .navrow > .estimate-nav-phone{order:2;margin:0}
+  html body.inner-page nav.nav > .navrow > .mobile-menu,
+  html body.menu-page nav.nav > .navrow > .mobile-menu{display:none!important}
+  html body.inner-page nav.nav .navrow>.logo .header-company-wordmark,
+  html body.menu-page nav.nav .navrow>.logo .header-company-wordmark{display:inline!important}
+}
+@media (max-width:999px){
+  html body.inner-page nav.nav > .navrow,
+  html body.menu-page nav.nav > .navrow{display:flex!important;align-items:center;flex-wrap:nowrap;gap:8px;min-height:76px}
+  html body.inner-page nav.nav > .navrow > .logo,
+  html body.menu-page nav.nav > .navrow > .logo{margin-right:auto}
+  html body.inner-page nav.nav > .navrow > .navlinks,
+  html body.menu-page nav.nav > .navrow > .navlinks,
+  html body.inner-page nav.nav > .navrow > .nav-socials,
+  html body.menu-page nav.nav > .navrow > .nav-socials{display:none!important}
+  html body.inner-page nav.nav > .navrow > .mobile-menu,
+  html body.menu-page nav.nav > .navrow > .mobile-menu{display:block!important;position:relative}
+  html body.inner-page nav.nav > .navrow > .mobile-menu > summary,
+  html body.menu-page nav.nav > .navrow > .mobile-menu > summary{display:grid;place-items:center;width:37px;height:37px;padding:0!important;list-style:none}
+  html body.inner-page nav.nav > .navrow > .mobile-menu > summary::-webkit-details-marker,
+  html body.menu-page nav.nav > .navrow > .mobile-menu > summary::-webkit-details-marker{display:none}
+  html body.inner-page nav.nav .header-hamburger,
+  html body.menu-page nav.nav .header-hamburger{display:grid;width:17px;gap:3px}
+  html body.inner-page nav.nav .header-hamburger i,
+  html body.menu-page nav.nav .header-hamburger i{height:2px;border-radius:2px}
+  html body.inner-page nav.nav .header-company-wordmark,
+  html body.menu-page nav.nav .header-company-wordmark{display:none!important}
+  html body.inner-page,
+  html body.menu-page{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  html body.inner-page .mobilebar,
+  html body.menu-page .mobilebar{display:grid!important;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:1000;min-height:60px;padding-bottom:env(safe-area-inset-bottom)}
+  html body.inner-page .mobilebar a,
+  html body.menu-page .mobilebar a{display:flex;align-items:center;justify-content:center;min-height:60px;text-decoration:none;font-weight:700}
+}
